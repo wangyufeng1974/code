@@ -1,0 +1,12 @@
+[workspace]
+restore_data_on_startup = True
+save_data_on_exit = True
+save_history = True
+save_non_project_files = False
+project_type = 'empty-project-type'
+recent_files = ['常见模块\\Pandas\\数据计算 计算年龄.py', '常见模块\\Pandas\\3\\用户表.csv', '常见模块\\Pandas\\数据计算 时间偏移.py', '常见模块\\Pandas\\数据分组.py']
+
+[main]
+version = 0.2.0
+recent_files = []
+
